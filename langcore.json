@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "seaside-girl",
+      "pack": "characters/seaside-girl/pack.json"
+    }
+  ]
+}
