@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "seaside-girl",
+  "creator": {
+    "name": "Cyrus",
+    "url": "https://github.com/cyruschoi"
+  },
+  "order": 117,
+  "accent": "#7C5CD6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.08,
+      "offsetY": 5.0
+    },
+    "eyeGaze": {
+      "irisX": 3,
+      "irisUpY": 2,
+      "irisDownY": 2,
+      "pupilX": 3,
+      "pupilUpY": 2,
+      "pupilDownY": 2,
+      "highlightMainX": 3.2,
+      "highlightMainY": 2.1,
+      "highlightSubX": 2.8,
+      "highlightSubY": 1.8
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "海边少女",
+      "studioTitle": "海边少女 Studio",
+      "tagline": "黑高领与紫白条纹袜 · 51 件真人写实拆件",
+      "featureHint": "眨眼、口型、发丝与裙摆物理、面捕驱动",
+      "keywords": "seaside-girl 海邊少女 seaside switch character"
+    },
+    "zh-TW": {
+      "name": "海邊少女",
+      "studioTitle": "海邊少女 Studio",
+      "tagline": "黑高領與紫白條紋襪 · 51 件真人寫實拆件",
+      "featureHint": "眨眼、口型、髮絲與裙襬物理、面捕驅動",
+      "keywords": "seaside-girl 海邊少女 seaside switch character"
+    },
+    "en": {
+      "name": "Seaside Girl",
+      "studioTitle": "Seaside Girl Studio",
+      "tagline": "Black turtleneck & purple striped socks · 51 photoreal parts",
+      "featureHint": "Blink, lip-sync, hair & skirt physics, face tracking",
+      "keywords": "seaside-girl 海邊少女 seaside switch character"
+    },
+    "ja": {
+      "name": "海辺の少女",
+      "studioTitle": "海辺の少女 Studio",
+      "tagline": "黒タートルと紫白ストライプソックス · 51パーツ",
+      "featureHint": "瞬き、口形、髪とスカートの物理、フェイストラッキング",
+      "keywords": "seaside-girl 海邊少女 seaside switch character"
+    },
+    "ko": {
+      "name": "바닷가 소녀",
+      "studioTitle": "바닷가 소녀 Studio",
+      "tagline": "블랙 터틀넥과 보라 스트라이프 양말 · 51파트",
+      "featureHint": "눈 깜빡임, 립싱크, 머리카락·치마 물리, 페이스 트래킹",
+      "keywords": "seaside-girl 海邊少女 seaside switch character"
+    }
+  }
+}
